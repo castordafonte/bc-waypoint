@@ -1,0 +1,1584 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="es-ES_tradnl" original="Waypoint – Configurable Wizard for BC">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2720865015 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field Status Buffer</source><target state="translated">Búfer de estado de campos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Búfer de estado de campos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 1417232546 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the condition the field must meet.</source><target state="translated">Especifica la condición que debe cumplir el campo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la condición que debe cumplir el campo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Check - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 1417232546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check</source><target state="translated">Comprobación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Check - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 1260872790 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value the field has now.</source><target state="translated">Especifica el valor que tiene ahora el campo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el valor que tiene ahora el campo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Current Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 1260872790 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Current Value</source><target state="translated">Valor actual</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Valor actual"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Current Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 2913739292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value that Apply Defaults writes when the field is blank.</source><target state="translated">Especifica el valor que escribe Aplicar valores por defecto cuando el campo está vacío.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el valor que escribe Aplicar valores por defecto cuando el campo está vacío."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Default Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 2913739292 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Value</source><target state="translated">Valor por defecto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Valor por defecto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Default Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 823559016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the field that is checked.</source><target state="translated">Especifica el campo que se comprueba.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el campo que se comprueba."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Field Caption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 823559016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field</source><target state="translated">Campo</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Field Caption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line number.</source><target state="translated">Especifica el número de línea.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el número de línea."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source><target state="translated">Nº línea</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº línea"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 1353916356 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the field meets the condition.</source><target state="translated">Especifica si el campo cumple la condición.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el campo cumple la condición."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Passed - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 1353916356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Passed</source><target state="translated">Correcto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Correcto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Passed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the field is OK or still pending.</source><target state="translated">Especifica si el campo está correcto o sigue pendiente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el campo está correcto o sigue pendiente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source><target state="translated">Estado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Estado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 494089240 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what the field is for and what to enter.</source><target state="translated">Especifica para qué sirve el campo y qué introducir.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica para qué sirve el campo y qué introducir."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Suggestion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2720865015 - Field 494089240 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Help Text</source><target state="translated">Texto de ayuda</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Texto de ayuda"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Field Status Buffer - Field Suggestion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Wizard</source><target state="translated">Asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - NamedType 3927205056" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 has no steps. Add at least one step before running it.</source><target state="translated">El asistente %1 no tiene pasos. Añada al menos un paso antes de ejecutarlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente %1 no tiene pasos. Añada al menos un paso antes de ejecutarlo.", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - NamedType NoWaypointsErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique code of the wizard.</source><target state="translated">Especifica el código único del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el código único del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source><target state="translated">Código</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Código"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3665605423 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the wizard has been finished at least once.</source><target state="translated">Especifica si el asistente se ha finalizado al menos una vez.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el asistente se ha finalizado al menos una vez."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Completed - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3665605423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed</source><target state="translated">Completado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Completado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Completed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 1540107796 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the wizard was last finished.</source><target state="translated">Especifica cuándo se finalizó el asistente por última vez.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuándo se finalizó el asistente por última vez."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Completed At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 1540107796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed At</source><target state="translated">Completado el</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Completado el"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Completed At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 710155858 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user who last finished the wizard.</source><target state="translated">Especifica el usuario que finalizó el asistente por última vez.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el usuario que finalizó el asistente por última vez."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Completed By - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 710155858 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed By</source><target state="translated">Completado por</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Completado por"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Completed By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the title shown in Assisted Setup and in the wizard header.</source><target state="translated">Especifica el título que se muestra en Configuración asistida y en la cabecera del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el título que se muestra en Configuración asistida y en la cabecera del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source><target state="translated">Descripción</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descripción"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 2891538263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the wizard can be run from Assisted Setup.</source><target state="translated">Especifica si el asistente se puede ejecutar desde Configuración asistida.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el asistente se puede ejecutar desde Configuración asistida."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Enabled - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 2891538263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enabled</source><target state="translated">Habilitado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Habilitado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Enabled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3877740908 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the welcome text shown on the first step of the wizard.</source><target state="translated">Especifica el texto de bienvenida del primer paso del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el texto de bienvenida del primer paso del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Instructional Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 3877740908 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instructional Text</source><target state="translated">Texto de instrucciones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Texto de instrucciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field Instructional Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 2765165018 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many steps the wizard has.</source><target state="translated">Especifica cuántos pasos tiene el asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántos pasos tiene el asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field No. of Waypoints - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1986662942 - Field 2765165018 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Waypoints</source><target state="translated">Nº de pasos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº de pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Route - Field No. of Waypoints - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint</source><target state="translated">Paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - NamedType 2566593199" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You cannot change the table while the step has fields configured. Delete the fields first.</source><target state="translated">No se puede cambiar la tabla mientras el paso tenga campos configurados. Elimine primero los campos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No se puede cambiar la tabla mientras el paso tenga campos configurados. Elimine primero los campos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - NamedType TableChangeErr</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 2879900210 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the title shown for this step.</source><target state="translated">Especifica el título que se muestra en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el título que se muestra en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Caption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 2879900210 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Caption</source><target state="translated">Título</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Título"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Caption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3877740908 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the explanation shown to the user on this step.</source><target state="translated">Especifica la explicación que ve el usuario en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la explicación que ve el usuario en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Instructional Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3877740908 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instructional Text</source><target state="translated">Texto de instrucciones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Texto de instrucciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Instructional Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3923446993 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many fields are checked or defaulted on this step.</source><target state="translated">Especifica cuántos campos se comprueban o rellenan en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántos campos se comprueban o rellenan en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field No. of Fields - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3923446993 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Fields</source><target state="translated">Nº de campos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº de campos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field No. of Fields - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 875965287 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the caption of the page launched on this step.</source><target state="translated">Especifica el nombre de la página que se abre en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el nombre de la página que se abre en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Page Caption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 875965287 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page Caption</source><target state="translated">Nombre página</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre página"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Page Caption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 894914730 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the page that the Open Page action launches on this step. Leave empty for an information-only step.</source><target state="translated">Especifica la página que abre la acción Abrir página en este paso. Déjelo vacío para un paso solo informativo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la página que abre la acción Abrir página en este paso. Déjelo vacío para un paso solo informativo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Page ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 894914730 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page ID</source><target state="translated">Id. página</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. página"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Page ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3119832900 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a filter view that selects the record to check, for example WHERE(Code=CONST(DEFAULT)). Leave empty for setup tables with a single record.</source><target state="translated">Especifica una vista de filtro que selecciona el registro a comprobar, por ejemplo WHERE(Code=CONST(DEFAULT)). Déjelo vacío para tablas de configuración con un único registro.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica una vista de filtro que selecciona el registro a comprobar, por ejemplo WHERE(Code=CONST(DEFAULT)). Déjelo vacío para tablas de configuración con un único registro."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Record View - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3119832900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record View</source><target state="translated">Vista de registro</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Vista de registro"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Record View - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 2910065960 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard this step belongs to.</source><target state="translated">Especifica el asistente al que pertenece el paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el asistente al que pertenece el paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Route Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 2910065960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wizard Code</source><target state="translated">Cód. asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Route Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 250551527 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the order of the step within the wizard.</source><target state="translated">Especifica el orden del paso dentro del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el orden del paso dentro del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Step No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 250551527 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step No.</source><target state="translated">Nº paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Step No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 1393533604 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the caption of the table checked on this step.</source><target state="translated">Especifica el nombre de la tabla que se comprueba en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el nombre de la tabla que se comprueba en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Table Caption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 1393533604 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table Caption</source><target state="translated">Nombre tabla</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre tabla"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Table Caption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the table whose fields are checked and defaulted on this step.</source><target state="translated">Especifica la tabla cuyos campos se comprueban y rellenan por defecto en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la tabla cuyos campos se comprueban y rellenan por defecto en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2948042868 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target state="translated">Id. tabla</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. tabla"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Field</source><target state="translated">Campo de paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campo de paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - NamedType 1856833301" size-unit="char" translate="yes" xml:space="preserve">
+          <source>With the Not Equals check the default value is the value the field must not have, so it cannot be applied.</source><target state="translated">Con la comprobación Distinto de, el valor por defecto es el que el campo no debe tener, así que no se puede aplicar.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Con la comprobación Distinto de, el valor por defecto es el que el campo no debe tener, así que no se puede aplicar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - NamedType ApplyNotEqualsErr</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 2032764105 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the Apply Defaults action writes the default value to this field.</source><target state="translated">Especifica si la acción Aplicar valores por defecto escribe el valor por defecto en este campo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si la acción Aplicar valores por defecto escribe el valor por defecto en este campo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Apply Default - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 2032764105 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Default</source><target state="translated">Aplicar por defecto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Aplicar por defecto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Apply Default - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 1417232546 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the condition the field must meet for the step to be considered complete. Equals and Not Equals compare the field with the default value.</source><target state="translated">Especifica la condición que debe cumplir el campo para considerar el paso completado. Igual a y Distinto de comparan el campo con el valor por defecto.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la condición que debe cumplir el campo para considerar el paso completado. Igual a y Distinto de comparan el campo con el valor por defecto."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Check - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 1417232546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check</source><target state="translated">Comprobación</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobación"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Check - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 2913739292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value that Apply Defaults writes when the field is blank. With the Equals check the field must have this value, and with Not Equals it must not have it.</source><target state="translated">Especifica el valor que escribe Aplicar valores por defecto cuando el campo está vacío. Con la comprobación Igual a el campo debe tener este valor, y con Distinto de no debe tenerlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el valor que escribe Aplicar valores por defecto cuando el campo está vacío. Con la comprobación Igual a el campo debe tener este valor, y con Distinto de no debe tenerlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Default Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 2913739292 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Value</source><target state="translated">Valor por defecto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Valor por defecto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Default Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 823559016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the caption of the field.</source><target state="translated">Especifica el nombre del campo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el nombre del campo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Field Caption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 823559016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field Caption</source><target state="translated">Nombre campo</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre campo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Field Caption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 3531868071 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the field to check or default.</source><target state="translated">Especifica el campo que se comprueba o rellena por defecto.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el campo que se comprueba o rellena por defecto."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Field No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 3531868071 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field No.</source><target state="translated">Nº campo</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº campo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line number.</source><target state="translated">Especifica el número de línea.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el número de línea."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source><target state="translated">Nº línea</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº línea"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 2910065960 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard this line belongs to.</source><target state="translated">Especifica el asistente al que pertenece la línea.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el asistente al que pertenece la línea."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Route Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 2910065960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wizard Code</source><target state="translated">Cód. asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cód. asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Route Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 250551527 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the step this line belongs to.</source><target state="translated">Especifica el paso al que pertenece la línea.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el paso al que pertenece la línea."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Step No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 250551527 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step No.</source><target state="translated">Nº paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nº paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Step No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 494089240 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the explanation shown next to the field in the wizard: what the field is for and what to enter.</source><target state="translated">Especifica la explicación que se muestra junto al campo en el asistente: para qué sirve el campo y qué introducir.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la explicación que se muestra junto al campo en el asistente: para qué sirve el campo y qué introducir."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Suggestion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 494089240 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Help Text</source><target state="translated">Texto de ayuda</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Texto de ayuda"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Suggestion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 3135334477 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the table of the field. It is copied from the step.</source><target state="translated">Especifica la tabla del campo. Se copia del paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la tabla del campo. Se copia del paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Table ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - Field 3135334477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Table ID</source><target state="translated">Id. tabla</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Id. tabla"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - Field Table ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 119268229 - NamedType 3746213293" maxwidth="1024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Build a setup wizard without code: choose the pages to open, the fields to check and the default values to apply.</source><target state="translated">Cree un asistente de configuración sin código: elija las páginas que se abren, los campos que se comprueban y los valores por defecto que se aplican.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un asistente de configuración sin código: elija las páginas que se abren, los campos que se comprueban y los valores por defecto que se aplican."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Guided Experience - NamedType CreateRouteDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 119268229 - NamedType 2713078305" maxwidth="50" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Waypoint wizard</source><target state="translated">Crear asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Guided Experience - NamedType CreateRouteShortTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 119268229 - NamedType 4135888943" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a Waypoint wizard</source><target state="translated">Crear un asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear un asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Guided Experience - NamedType CreateRouteTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 119268229 - NamedType 596699327" maxwidth="1024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the configurable setup wizards defined with Waypoint and see which ones are completed.</source><target state="translated">Ejecute los asistentes de configuración definidos con Waypoint y vea cuáles están completados.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecute los asistentes de configuración definidos con Waypoint y vea cuáles están completados."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Guided Experience - NamedType RunRoutesDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 119268229 - NamedType 88258443" maxwidth="50" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint wizards</source><target state="translated">Asistentes Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asistentes Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Guided Experience - NamedType RunRoutesShortTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 119268229 - NamedType 1178833741" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run Waypoint wizards</source><target state="translated">Ejecutar asistentes Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecutar asistentes Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Guided Experience - NamedType RunRoutesTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 450345902" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Don't show again</source><target state="translated">No volver a mostrar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No volver a mostrar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType DontShowAgainTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 29364106" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reminds on the Waypoint Wizards page that some enabled wizards have not been finished yet.</source><target state="translated">Recuerda en la página Asistentes Waypoint que algunos asistentes habilitados no se han finalizado todavía.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Recuerda en la página Asistentes Waypoint que algunos asistentes habilitados no se han finalizado todavía."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType NotCompletedDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 2436135497" maxwidth="128" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint: wizards not finished</source><target state="translated">Waypoint: asistentes sin finalizar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint: asistentes sin finalizar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType NotCompletedNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 220217681" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suggests creating a wizard step by step when the Waypoint Wizards page is empty.</source><target state="translated">Sugiere crear un asistente paso a paso cuando la página Asistentes Waypoint está vacía.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Sugiere crear un asistente paso a paso cuando la página Asistentes Waypoint está vacía."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType NoWizardsDescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 3814812660" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You do not have any wizard yet. Create one to guide users through the setup pages of an extension.</source><target state="translated">Aún no tiene ningún asistente. Cree uno para guiar a los usuarios por las páginas de configuración de una extensión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Aún no tiene ningún asistente. Cree uno para guiar a los usuarios por las páginas de configuración de una extensión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType NoWizardsMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 3215688170" maxwidth="128" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint: no wizard created yet</source><target state="translated">Waypoint: aún no hay ningún asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint: aún no hay ningún asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType NoWizardsNameTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 2785431527" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 is enabled but nobody has finished it yet.</source><target state="translated">El asistente %1 está habilitado pero nadie lo ha finalizado todavía.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente %1 está habilitado pero nadie lo ha finalizado todavía.", %1 = Wizard code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType OneNotCompletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 2017506624" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show them</source><target state="translated">Mostrarlos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Mostrarlos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType ShowPendingTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 800998431 - NamedType 2847241263" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 enabled wizards have not been finished yet.</source><target state="translated">%1 asistentes habilitados no se han finalizado todavía.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 asistentes habilitados no se han finalizado todavía.", %1 = Number of wizards</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Notifications - NamedType SomeNotCompletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3286141712" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Waypoint wizard</source><target state="translated">Exportar asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType ExportDialogTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 2863466599" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Waypoint wizard</source><target state="translated">Importar asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importar asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType ImportDialogTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3983763326" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The file is not a valid Waypoint wizard.</source><target state="translated">El fichero no es un asistente Waypoint válido.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El fichero no es un asistente Waypoint válido."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType InvalidFileErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 125734871" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 already exists. Do you want to replace it?</source><target state="translated">El asistente %1 ya existe. ¿Desea reemplazarlo?</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente %1 ya existe. ¿Desea reemplazarlo?", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType OverwriteQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 2832944024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- defaultValue is written as text in the format of the field. With check 2 or 3 it is the value to compare with. Otherwise set it only when there is a sensible default (the InitValue of the field, an obvious code or a value from demo data), and set applyDefault to true on those lines so that it is written when the field is blank. Never set applyDefault with check 3.</source><target state="translated">- defaultValue se escribe como texto en el formato del campo. Con check 2 o 3 es el valor con el que se compara. En los demás casos rellénalo solo cuando haya un valor por defecto razonable (el InitValue del campo, un código evidente o un valor de datos de demostración), y pon applyDefault a true en esas líneas para que se escriba cuando el campo esté vacío. No pongas nunca applyDefault con check 3.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- defaultValue se escribe como texto en el formato del campo. Con check 2 o 3 es el valor con el que se compara. En los demás casos rellénalo solo cuando haya un valor por defecto razonable (el InitValue del campo, un código evidente o un valor de datos de demostración), y pon applyDefault a true en esas líneas para que se escriba cuando el campo esté vacío. No pongas nunca applyDefault con check 3."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptDefaultsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 231298304" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download AI instructions</source><target state="translated">Descargar instrucciones IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descargar instrucciones IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptDialogTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3398625999" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- Add one entry in fields for each field the user must review. fieldNo is the field number in the table. check is 1 (Not Blank) for every field the extension needs to work, 2 (Equals) when the field must have the value in defaultValue, 3 (Not Equals) when it must not have it, 4 (Record Exists) to only require the record, and 0 (None) only for optional fields that the user should just see. Do not use Not Blank on Boolean fields unless they must be enabled. Number lineNo by 10000.</source><target state="translated">- Añade una entrada en fields por cada campo que el usuario deba revisar. fieldNo es el número de campo en la tabla. check es 1 (No vacío) para cada campo que la extensión necesita para funcionar, 2 (Igual a) cuando el campo debe tener el valor de defaultValue, 3 (Distinto de) cuando no debe tenerlo, 4 (Existe registro) para exigir solo el registro, y 0 (Ninguna) solo para campos opcionales que el usuario solo deba ver. No uses No vacío en campos Boolean salvo que deban estar activados. Numera lineNo de 10000 en 10000.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Añade una entrada en fields por cada campo que el usuario deba revisar. fieldNo es el número de campo en la tabla. check es 1 (No vacío) para cada campo que la extensión necesita para funcionar, 2 (Igual a) cuando el campo debe tener el valor de defaultValue, 3 (Distinto de) cuando no debe tenerlo, 4 (Existe registro) para exigir solo el registro, y 0 (Ninguna) solo para campos opcionales que el usuario solo deba ver. No uses No vacío en campos Boolean salvo que deban estar activados. Numera lineNo de 10000 en 10000."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptFieldsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 2266074251" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- Choose the setup pages among extensionPages: setup tables (usually a single-record table with a Primary Key field), and cards or lists that must be filled in before the extension can be used. Leave out master data and documents. Add the standardSetupPages that the extension needs, with the fields it requires there. Use the source code only to understand what each field is for and which ones the extension needs.</source><target state="translated">- Elige las páginas de configuración entre extensionPages: tablas de configuración (normalmente una tabla de un único registro con un campo Primary Key), y fichas o listas que hay que rellenar antes de poder usar la extensión. Deja fuera los datos maestros y los documentos. Añade las standardSetupPages que necesite la extensión, con los campos que requiere en ellas. Usa el código fuente solo para entender para qué sirve cada campo y cuáles necesita la extensión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Elige las páginas de configuración entre extensionPages: tablas de configuración (normalmente una tabla de un único registro con un campo Primary Key), y fichas o listas que hay que rellenar antes de poder usar la extensión. Deja fuera los datos maestros y los documentos. Añade las standardSetupPages que necesite la extensión, con los campos que requiere en ellas. Usa el código fuente solo para entender para qué sirve cada campo y cuáles necesita la extensión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptFindPagesTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 455793598" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- For each waypoint: pageId is the ID of the page and tableId its sourceTableId. Leave recordView empty for single-record setup tables, or use a table view such as WHERE(Code=CONST(DEFAULT)) to select one record of a table with a key.</source><target state="translated">- En cada paso: pageId es el ID de la página y tableId su sourceTableId. Deja recordView vacío en tablas de configuración de un único registro, o usa una vista como WHERE(Code=CONST(DEFAULT)) para seleccionar un registro de una tabla con clave.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- En cada paso: pageId es el ID de la página y tableId su sourceTableId. Deja recordView vacío en tablas de configuración de un único registro, o usa una vista como WHERE(Code=CONST(DEFAULT)) para seleccionar un registro de una tabla con clave."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptIdsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 1210704873" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instructions</source><target state="translated">Instrucciones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Instrucciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptInstructionsTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 4274661294" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You are working in a Business Central AL extension. Fill in the file waypoint-template.json so that it describes a Waypoint assisted setup wizard for every setup page of this extension.</source><target state="translated">Estás trabajando en una extensión AL de Business Central. Rellena el fichero waypoint-template.json para que describa un asistente de configuración Waypoint para todas las páginas de configuración de esta extensión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Estás trabajando en una extensión AL de Business Central. Rellena el fichero waypoint-template.json para que describa un asistente de configuración Waypoint para todas las páginas de configuración de esta extensión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptIntroTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3525296374" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- Create one waypoint per page. Order them so that each step only depends on earlier steps, for example number series and dimensions before the setups that use them. Number stepNo from 1.</source><target state="translated">- Crea un paso (waypoint) por página. Ordénalos para que cada paso solo dependa de los anteriores, por ejemplo series numéricas y dimensiones antes que las configuraciones que las usan. Numera stepNo desde 1.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Crea un paso (waypoint) por página. Ordénalos para que cada paso solo dependa de los anteriores, por ejemplo series numéricas y dimensiones antes que las configuraciones que las usan. Numera stepNo desde 1."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptOrderTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 1630756949" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- Respect the lengths in the _help section and keep schemaVersion as 1 and enabled as false. Remove the _help and _objects sections, write the result into waypoint-template.json, and finish with a short summary of the steps you created.</source><target state="translated">- Respeta las longitudes de la sección _help y mantén schemaVersion a 1 y enabled a false. Elimina las secciones _help y _objects, escribe el resultado en waypoint-template.json y termina con un resumen breve de los pasos creados.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Respeta las longitudes de la sección _help y mantén schemaVersion a 1 y enabled a false. Elimina las secciones _help y _objects, escribe el resultado en waypoint-template.json y termina con un resumen breve de los pasos creados."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptOutputTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 266085999" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- Take pageId, tableId and fieldNo from the _objects section of the template: extensionPages and extensionTables come from the extension chosen in Business Central, and standardSetupPages and standardSetupTables cover the usual standard setup pages. All tables include their fields, also the ones added by table extensions. Do not look up object IDs in the code or in the .app packages. Never invent IDs: if a page or field is not in _objects, leave it out.</source><target state="translated">- Toma pageId, tableId y fieldNo de la sección _objects de la plantilla: extensionPages y extensionTables vienen de la extensión elegida en Business Central, y standardSetupPages y standardSetupTables cubren las páginas de configuración estándar habituales. Todas las tablas incluyen sus campos, también los que añaden las extensiones de tabla. No busques IDs de objeto en el código ni en los paquetes .app. No inventes IDs: si una página o un campo no está en _objects, déjalo fuera.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Toma pageId, tableId y fieldNo de la sección _objects de la plantilla: extensionPages y extensionTables vienen de la extensión elegida en Business Central, y standardSetupPages y standardSetupTables cubren las páginas de configuración estándar habituales. Todas las tablas incluyen sus campos, también los que añaden las extensiones de tabla. No busques IDs de objeto en el código ni en los paquetes .app. No inventes IDs: si una página o un campo no está en _objects, déjalo fuera."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptSourceOnlyTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 2138537270" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- Write caption, instructionalText and suggestion in the language of the users, short and practical. suggestion is the help text shown next to the field: what it is for and what to enter.</source><target state="translated">- Escribe caption, instructionalText y suggestion en el idioma de los usuarios, de forma breve y práctica. suggestion es el texto de ayuda que se muestra junto al campo: para qué sirve y qué introducir.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Escribe caption, instructionalText y suggestion en el idioma de los usuarios, de forma breve y práctica. suggestion es el texto de ayuda que se muestra junto al campo: para qué sirve y qué introducir."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptTextsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3360759960" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Generate a Waypoint wizard</source><target state="translated">Generar un asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Generar un asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3418611777" size-unit="char" translate="yes" xml:space="preserve">
+          <source>- To read the source code, use the search and file tools of your editor instead of shell commands such as rg, grep or findstr, which may not be available on this computer.</source><target state="translated">- Para leer el código fuente, usa las herramientas de búsqueda y de ficheros de tu editor en lugar de comandos de terminal como rg, grep o findstr, que pueden no estar disponibles en este equipo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="- Para leer el código fuente, usa las herramientas de búsqueda y de ficheros de tu editor en lugar de comandos de terminal como rg, grep o findstr, que pueden no estar disponibles en este equipo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType PromptToolsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 2124045060" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download Waypoint template</source><target state="translated">Descargar plantilla Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descargar plantilla Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType TemplateDialogTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 4248474443" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field not found</source><target state="translated">Campo no encontrado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campo no encontrado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType FieldNotFoundTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 1969745873" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The default value %1 is not valid for the field %2.</source><target state="translated">El valor por defecto %1 no es válido para el campo %2.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El valor por defecto %1 no es válido para el campo %2.", %1 = Default value, %2 = Field caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType InvalidDefaultErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 1926781481" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The step %1 has no page to open.</source><target state="translated">El paso %1 no tiene página para abrir.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El paso %1 no tiene página para abrir.", %1 = Step caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType NoPageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 2874782692" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OK</source><target state="translated">Correcto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Correcto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType PassedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 3053098233" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending</source><target state="translated">Pendiente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pendiente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType PendingTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 2069783882" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record not found</source><target state="translated">Registro no encontrado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Registro no encontrado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType RecordNotFoundTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 2210863637" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The record for step %1 does not exist. Open the page and create it before applying default values.</source><target state="translated">El registro del paso %1 no existe. Abra la página y créelo antes de aplicar valores por defecto.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El registro del paso %1 no existe. Abra la página y créelo antes de aplicar valores por defecto.", %1 = Step caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType RecordToDefaultNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 3458570292" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default values are not supported for fields of type %1 (field %2).</source><target state="translated">No se admiten valores por defecto para campos de tipo %1 (campo %2).</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No se admiten valores por defecto para campos de tipo %1 (campo %2).", %1 = Field type, %2 = Field caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType UnsupportedTypeErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2076413070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fields to Review</source><target state="translated">Campos a revisar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campos a revisar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Field Status Part - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>About wizard details</source><target state="translated">Acerca de los detalles del asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Acerca de los detalles del asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Describe the wizard, add its steps and, for the selected step, the fields to check below. Choose **Start Wizard** to see it as your users will.</source><target state="translated">Describa el asistente, añada sus pasos y, para el paso seleccionado, los campos que se comprueban debajo. Pulse **Iniciar asistente** para verlo como lo verán sus usuarios.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Describa el asistente, añada sus pasos y, para el paso seleccionado, los campos que se comprueban debajo. Pulse **Iniciar asistente** para verlo como lo verán sus usuarios."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Wizard</source><target state="translated">Asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 312909416 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completion</source><target state="translated">Finalización</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Finalización"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control Completion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source><target state="translated">General</target>
+          <note from="Developer" annotates="general" priority="2">ESP="General"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3877740908 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The welcome text</source><target state="translated">El texto de bienvenida</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El texto de bienvenida"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control Instructional Text - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3877740908 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Users read this text on the first page of the wizard. Explain what they are going to set up and why.</source><target state="translated">Los usuarios leen este texto en la primera página del asistente. Explique qué van a configurar y por qué.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Los usuarios leen este texto en la primera página del asistente. Explique qué van a configurar y por qué."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control Instructional Text - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3261067926 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fields of the step</source><target state="translated">Campos del paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campos del paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control WaypointFields - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3261067926 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For the step selected above, choose the fields to check, the help text users see next to each one, and the default value that Apply Defaults writes when the field is blank.</source><target state="translated">Para el paso seleccionado arriba, elija los campos que se comprueban, el texto de ayuda que ven los usuarios junto a cada uno y el valor por defecto que escribe Aplicar valores por defecto cuando el campo está vacío.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Para el paso seleccionado arriba, elija los campos que se comprueban, el texto de ayuda que ven los usuarios junto a cada uno y el valor por defecto que escribe Aplicar valores por defecto cuando el campo está vacío."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control WaypointFields - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3848048428 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The steps</source><target state="translated">Los pasos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Los pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control Waypoints - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3848048428 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Each step can open a page, check fields of a table, or both. Steps run in the order of Step No.</source><target state="translated">Cada paso puede abrir una página, comprobar campos de una tabla, o ambas cosas. Los pasos se ejecutan en el orden de Nº paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cada paso puede abrir una página, comprobar campos de una tabla, o ambas cosas. Los pasos se ejecutan en el orden de Nº paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control Waypoints - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Control 3848048428 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoints</source><target state="translated">Pasos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Control Waypoints - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 1192155572 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI and Files</source><target state="translated">IA y ficheros</target>
+          <note from="Developer" annotates="general" priority="2">ESP="IA y ficheros"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action AI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 2585802631 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download this wizard as a JSON file to import it in another environment.</source><target state="translated">Descarga este asistente como fichero JSON para importarlo en otro entorno.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descarga este asistente como fichero JSON para importarlo en otro entorno."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action ExportRoute - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 2585802631 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export</source><target state="translated">Exportar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action ExportRoute - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 414330453 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint</source><target state="translated">Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action Waypoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 4203106735 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change this wizard step by step.</source><target state="translated">Modifica este asistente paso a paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Modifica este asistente paso a paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action EditWithWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 4203106735 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Step by Step</source><target state="translated">Editar paso a paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Editar paso a paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action EditWithWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 1543291133 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run this wizard.</source><target state="translated">Ejecuta este asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecuta este asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action StartWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 1543291133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Wizard</source><target state="translated">Iniciar asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Iniciar asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action StartWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 754893721 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI and Files</source><target state="translated">IA y ficheros</target>
+          <note from="Developer" annotates="general" priority="2">ESP="IA y ficheros"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action Category_AI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3050572634 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source><target state="translated">Inicio</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Card - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>About Waypoint wizards</source><target state="translated">Acerca de los asistentes Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Acerca de los asistentes Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A Waypoint wizard guides users through the setup pages of any extension, in order. Each step opens a page, checks its fields, shows a help text next to each one and can apply default values. Create one step by step, or let your AI coding assistant fill it in with **Generate with AI**.</source><target state="translated">Un asistente Waypoint guía a los usuarios por las páginas de configuración de cualquier extensión, en orden. Cada paso abre una página, comprueba sus campos, muestra un texto de ayuda junto a cada uno y puede aplicar valores por defecto. Cree uno paso a paso, o deje que su asistente de programación con IA lo rellene con **Generar con IA**.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Un asistente Waypoint guía a los usuarios por las páginas de configuración de cualquier extensión, en orden. Cada paso abre una página, comprueba sus campos, muestra un texto de ayuda junto a cada uno y puede aplicar valores por defecto. Cree uno paso a paso, o deje que su asistente de programación con IA lo rellene con **Generar con IA**."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Wizards</source><target state="translated">Asistentes Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asistentes Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - NamedType 1403726720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 has been imported and is disabled until you review it.</source><target state="translated">Se ha importado el asistente %1 y está deshabilitado hasta que lo revise.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Se ha importado el asistente %1 y está deshabilitado hasta que lo revise.", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - NamedType RouteImportedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 1192155572 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI and Files</source><target state="translated">IA y ficheros</target>
+          <note from="Developer" annotates="general" priority="2">ESP="IA y ficheros"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action AI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 2585802631 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download the selected wizard as a JSON file to import it in another environment.</source><target state="translated">Descarga el asistente seleccionado como fichero JSON para importarlo en otro entorno.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descarga el asistente seleccionado como fichero JSON para importarlo en otro entorno."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action ExportRoute - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 2585802631 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export</source><target state="translated">Exportar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action ExportRoute - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 435426147 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A wizard for your extension with AI</source><target state="translated">Un asistente para su extensión con IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Un asistente para su extensión con IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action GenerateWithAI - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 435426147 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Get an empty wizard template and the instructions for your AI coding assistant to fill it in for all the setup pages of your extension.</source><target state="translated">Obtiene una plantilla de asistente vacía y las instrucciones para que su asistente de programación con IA la rellene para todas las páginas de configuración de su extensión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Obtiene una plantilla de asistente vacía y las instrucciones para que su asistente de programación con IA la rellene para todas las páginas de configuración de su extensión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action GenerateWithAI - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 435426147 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Downloads a template with the pages, tables and fields of your extension, and the instructions for your AI coding assistant to turn them into a wizard. Nothing leaves Business Central unless you share the files.</source><target state="translated">Descarga una plantilla con las páginas, tablas y campos de su extensión, y las instrucciones para que su asistente de programación con IA las convierta en un asistente. Nada sale de Business Central salvo que usted comparta los ficheros.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descarga una plantilla con las páginas, tablas y campos de su extensión, y las instrucciones para que su asistente de programación con IA las convierta en un asistente. Nada sale de Business Central salvo que usted comparta los ficheros."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action GenerateWithAI - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 435426147 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Generate with AI</source><target state="translated">Generar con IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Generar con IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action GenerateWithAI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 2094600576 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Move wizards between environments</source><target state="translated">Mueva asistentes entre entornos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Mueva asistentes entre entornos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action ImportRoute - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 2094600576 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import a wizard from a JSON file exported from Waypoint.</source><target state="translated">Importa un asistente desde un fichero JSON exportado desde Waypoint.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importa un asistente desde un fichero JSON exportado desde Waypoint."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action ImportRoute - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 2094600576 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imports a wizard exported from another environment, or completed by your AI assistant. The wizard is always disabled and must be reviewed before you enable it.</source><target state="translated">Importa un asistente exportado desde otro entorno, o completado por su asistente de IA. El asistente siempre queda deshabilitado y debe revisarse antes de habilitarlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importa un asistente exportado desde otro entorno, o completado por su asistente de IA. El asistente siempre queda deshabilitado y debe revisarse antes de habilitarlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action ImportRoute - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 2094600576 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import</source><target state="translated">Importar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action ImportRoute - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 414330453 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint</source><target state="translated">Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action Waypoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 4203106735 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change the selected wizard step by step.</source><target state="translated">Modifica el asistente seleccionado paso a paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Modifica el asistente seleccionado paso a paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action EditWithWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 4203106735 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Step by Step</source><target state="translated">Editar paso a paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Editar paso a paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action EditWithWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 3634272783 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start here</source><target state="translated">Empiece aquí</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Empiece aquí"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action NewWithWizard - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 3634272783 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a new wizard step by step.</source><target state="translated">Crea un asistente nuevo paso a paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crea un asistente nuevo paso a paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action NewWithWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 3634272783 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The step-by-step wizard asks for a code and a welcome text, and then for the steps and the fields to check in each one.</source><target state="translated">El asistente paso a paso pide un código y un texto de bienvenida, y después los pasos y los campos que se comprueban en cada uno.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente paso a paso pide un código y un texto de bienvenida, y después los pasos y los campos que se comprueban en cada uno."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action NewWithWizard - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 3634272783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Wizard Step by Step</source><target state="translated">Nuevo asistente paso a paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Nuevo asistente paso a paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action NewWithWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 1543291133 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run it</source><target state="translated">Ejecútelo</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecútelo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action StartWizard - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 1543291133 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the selected wizard.</source><target state="translated">Ejecuta el asistente seleccionado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecuta el asistente seleccionado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action StartWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 1543291133 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Runs the selected wizard. Users can also run it from Assisted Setup, under the Waypoint group.</source><target state="translated">Ejecuta el asistente seleccionado. Los usuarios también pueden ejecutarlo desde Configuración asistida, en el grupo Waypoint.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecuta el asistente seleccionado. Los usuarios también pueden ejecutarlo desde Configuración asistida, en el grupo Waypoint."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action StartWizard - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 1543291133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Wizard</source><target state="translated">Iniciar asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Iniciar asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action StartWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 754893721 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI and Files</source><target state="translated">IA y ficheros</target>
+          <note from="Developer" annotates="general" priority="2">ESP="IA y ficheros"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action Category_AI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2130457820 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source><target state="translated">Inicio</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route List - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source><target state="translated">Código</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Código"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique code of the wizard.</source><target state="translated">Especifica el código único del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el código único del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create a Waypoint Wizard</source><target state="translated">Crear un asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear un asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - NamedType 4048873246" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 is not finished. Do you want to delete it?</source><target state="translated">El asistente %1 no está terminado. ¿Desea eliminarlo?</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente %1 no está terminado. ¿Desea eliminarlo?", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - NamedType DeleteDraftQst</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - NamedType 1094257261" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit a Waypoint Wizard</source><target state="translated">Editar un asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Editar un asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - NamedType EditRouteCaptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - NamedType 3927205056" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add at least one step to the wizard.</source><target state="translated">Añada al menos un paso al asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Añada al menos un paso al asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - NamedType NoWaypointsErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - NamedType 3597091848" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 already exists. Choose another code or edit the existing wizard.</source><target state="translated">El asistente %1 ya existe. Elija otro código o edite el asistente existente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente %1 ya existe. Elija otro código o edite el asistente existente.", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - NamedType RouteExistsErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 197703991 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source><target state="translated">Especifica el banner del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control MediaResourcesDone - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3565160585 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Finish to save the wizard. Users can run it from Assisted Setup or from the Waypoint Wizards page.</source><target state="translated">Pulse Finalizar para guardar el asistente. Los usuarios pueden ejecutarlo desde Configuración asistida o desde la página Asistentes Waypoint.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Finalizar para guardar el asistente. Los usuarios pueden ejecutarlo desde Configuración asistida o desde la página Asistentes Waypoint."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control ThatsIt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3565160585 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>That's it!</source><target state="translated">¡Eso es todo!</target>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Eso es todo!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control ThatsIt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3281549423 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the new wizard starts when you choose Finish.</source><target state="translated">Especifica si el nuevo asistente se inicia al pulsar Finalizar.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si el nuevo asistente se inicia al pulsar Finalizar."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control RunNowField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3281549423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run the wizard now</source><target state="translated">Ejecutar el asistente ahora</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ejecutar el asistente ahora"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control RunNowField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3724966386 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Give the wizard a code and the texts users see when they run it.</source><target state="translated">Asigne al asistente un código y los textos que verán los usuarios al ejecutarlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asigne al asistente un código y los textos que verán los usuarios al ejecutarlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control RouteHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3724966386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Describe the Wizard</source><target state="translated">Describa el asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Describa el asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control RouteHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 2390380970 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source><target state="translated">Especifica el banner del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control MediaResourcesStandard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3680874105 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add one line per step. Choose the page to open and the table to check, then define the checks, help texts and default values of its fields below.</source><target state="translated">Añada una línea por paso. Elija la página que se abre y la tabla que se comprueba, y después defina abajo las comprobaciones, textos de ayuda y valores por defecto de sus campos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Añada una línea por paso. Elija la página que se abre y la tabla que se comprueba, y después defina abajo las comprobaciones, textos de ayuda y valores por defecto de sus campos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control WaypointsHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 3680874105 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Add the Waypoints</source><target state="translated">Añada los pasos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Añada los pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control WaypointsHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 2080860199 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A Waypoint wizard is built from data. Each step can open any page, check fields in any table, suggest what to fill in and apply default values. No code is needed.</source><target state="translated">Un asistente Waypoint se construye a partir de datos. Cada paso puede abrir cualquier página, comprobar campos de cualquier tabla, sugerir qué rellenar y aplicar valores por defecto. No hace falta código.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Un asistente Waypoint se construye a partir de datos. Cada paso puede abrir cualquier página, comprobar campos de cualquier tabla, sugerir qué rellenar y aplicar valores por defecto. No hace falta código."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control WelcomeHeader - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 2080860199 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Welcome to Waypoint</source><target state="translated">Bienvenido a Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Bienvenido a Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control WelcomeHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 4145892848 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Next to describe the wizard.</source><target state="translated">Pulse Siguiente para describir el asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Siguiente para describir el asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control WelcomeLetsGo - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Control 4145892848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Let's go!</source><target state="translated">¡Vamos!</target>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Vamos!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Control WelcomeLetsGo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Action 2438272767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the previous step.</source><target state="translated">Va al paso anterior.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso anterior."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Action ActionBack - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Action 2438272767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Back</source><target state="translated">Atrás</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Atrás"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Action ActionBack - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Action 3259912055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Save the wizard and close.</source><target state="translated">Guarda el asistente y cierra.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Guarda el asistente y cierra."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Action ActionFinish - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Action 3259912055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finish</source><target state="translated">Finalizar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Finalizar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Action ActionFinish - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Action 914282563 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the next step.</source><target state="translated">Va al paso siguiente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso siguiente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Action ActionNext - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2898305746 - Action 914282563 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Next</source><target state="translated">Siguiente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Siguiente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Setup Wizard - Action ActionNext - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Property 1064389655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>About generating a wizard with AI</source><target state="translated">Acerca de generar un asistente con IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Acerca de generar un asistente con IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Property AboutTitle</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Property 247559172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint does not call any AI. It gives you a template with the IDs of your extension and the instructions for your own AI coding assistant, and you import what it writes. Follow the four steps below.</source><target state="translated">Waypoint no llama a ninguna IA. Le da una plantilla con los IDs de su extensión y las instrucciones para su propio asistente de programación con IA, y usted importa lo que escriba. Siga los cuatro pasos de abajo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint no llama a ninguna IA. Le da una plantilla con los IDs de su extensión y las instrucciones para su propio asistente de programación con IA, y usted importa lo que escriba. Siga los cuatro pasos de abajo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Property AboutText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Generate a Wizard with AI</source><target state="translated">Generar un asistente con IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Generar un asistente con IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - NamedType 2419077775" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import...</source><target state="translated">Importar...</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importar..."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - NamedType ImportLinkTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - NamedType 337956114" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You have not chosen an extension, so the template only lists the standard setup pages. Do you want to continue?</source><target state="translated">No ha elegido ninguna extensión, así que la plantilla solo incluirá las páginas de configuración estándar. ¿Desea continuar?</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No ha elegido ninguna extensión, así que la plantilla solo incluirá las páginas de configuración estándar. ¿Desea continuar?"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - NamedType NoExtensionQst</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - NamedType 1403726720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 has been imported. It is disabled until you review it and enable it.</source><target state="translated">Se ha importado el asistente %1. Está deshabilitado hasta que lo revise y lo habilite.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Se ha importado el asistente %1. Está deshabilitado hasta que lo revise y lo habilite.", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - NamedType RouteImportedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 971526958 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Before You Start</source><target state="translated">Antes de empezar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Antes de empezar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control BeforeYouStart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 266326090 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies that you accept the conditions above. The steps of this page are available only after you accept them, and your choice is remembered for your next sessions.</source><target state="translated">Especifica que acepta las condiciones anteriores. Los pasos de esta página solo están disponibles cuando las acepta, y su elección se recuerda para las próximas sesiones.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica que acepta las condiciones anteriores. Los pasos de esta página solo están disponibles cuando las acepta, y su elección se recuerda para las próximas sesiones."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control TermsAcceptedField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 266326090 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>I accept these conditions</source><target state="translated">Acepto estas condiciones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Acepto estas condiciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control TermsAcceptedField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2394849948 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint does not include, sell or pay for any AI service. Using these instructions with an AI coding assistant may consume tokens, requests or credits of your own subscription. Those costs, the terms of the assistant and the wizard it produces are your responsibility, and Waypoint is not liable for them. Always review the imported wizard before you enable it.</source><target state="translated">Waypoint no incluye, vende ni paga ningún servicio de IA. Usar estas instrucciones con un asistente de programación con IA puede consumir tokens, peticiones o créditos de su propia suscripción. Esos costes, las condiciones del asistente y el asistente que genere son responsabilidad suya, y Waypoint no se hace responsable de ellos. Revise siempre el asistente importado antes de habilitarlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint no incluye, vende ni paga ningún servicio de IA. Usar estas instrucciones con un asistente de programación con IA puede consumir tokens, peticiones o créditos de su propia suscripción. Esos costes, las condiciones del asistente y el asistente que genere son responsabilidad suya, y Waypoint no se hace responsable de ellos. Revise siempre el asistente importado antes de habilitarlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Costs - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2394849948 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Costs and Results</source><target state="translated">Costes y resultados de la IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Costes y resultados de la IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Costs - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 3142569618 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint does not send anything outside Business Central and does not connect to any AI service. The template only contains metadata (IDs, names and captions of pages, tables and fields), never business records such as customers, entries or amounts. Both files are downloaded to your device only, and you decide whether to share them with an AI coding assistant.</source><target state="translated">Waypoint no envía nada fuera de Business Central ni se conecta a ningún servicio de IA. La plantilla solo contiene metadatos (IDs, nombres y títulos de páginas, tablas y campos), nunca registros de negocio como clientes, movimientos o importes. Los dos ficheros se descargan únicamente en su equipo, y usted decide si los comparte con un asistente de programación con IA.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint no envía nada fuera de Business Central ni se conecta a ningún servicio de IA. La plantilla solo contiene metadatos (IDs, nombres y títulos de páginas, tablas y campos), nunca registros de negocio como clientes, movimientos o importes. Los dos ficheros se descargan únicamente en su equipo, y usted decide si los comparte con un asistente de programación con IA."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Privacy - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 3142569618 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your Data Stays in Business Central</source><target state="translated">Sus datos no salen de Business Central</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Sus datos no salen de Business Central"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Privacy - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2201722576 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Instructions (waypoint-prompt.md)</source><target state="translated">Instrucciones IA (waypoint-prompt.md)</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Instrucciones IA (waypoint-prompt.md)"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control InstructionsHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2066257451 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the instructions that your AI coding assistant follows to fill in the template.</source><target state="translated">Especifica las instrucciones que sigue su asistente de programación con IA para rellenar la plantilla.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica las instrucciones que sigue su asistente de programación con IA para rellenar la plantilla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control InstructionsField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 3799421171 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Steps</source><target state="translated">Pasos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Steps - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2916936581 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose the installed extension you want to configure. The template lists its pages, tables and fields, and the usual standard setup pages, so that your AI coding assistant does not need to look up IDs.</source><target state="translated">Elija la extensión instalada que quiere configurar. La plantilla incluye sus páginas, tablas y campos, y las páginas de configuración estándar habituales, para que su asistente de programación con IA no tenga que buscar IDs.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Elija la extensión instalada que quiere configurar. La plantilla incluye sus páginas, tablas y campos, y las páginas de configuración estándar habituales, para que su asistente de programación con IA no tenga que buscar IDs."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step1 - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2916936581 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>1. Choose the Extension</source><target state="translated">1. Elija la extensión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="1. Elija la extensión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 552883469 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the installed extension to configure. Choose the field to select it.</source><target state="translated">Especifica la extensión instalada que se quiere configurar. Pulse el campo para seleccionarla.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la extensión instalada que se quiere configurar. Pulse el campo para seleccionarla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control ExtensionField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 552883469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Extension</source><target state="translated">Extensión</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Extensión"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control ExtensionField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2279239964 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Save both files in the root folder of the AL project of that extension.</source><target state="translated">Guarde los dos ficheros en la carpeta raíz del proyecto AL de esa extensión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Guarde los dos ficheros en la carpeta raíz del proyecto AL de esa extensión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step2 - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2279239964 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2. Download Both Files</source><target state="translated">2. Descargue los dos ficheros</target>
+          <note from="Developer" annotates="general" priority="2">ESP="2. Descargue los dos ficheros"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2699617480 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the instructions for your AI coding assistant. Choose them to download them.</source><target state="translated">Especifica las instrucciones para su asistente de programación con IA. Púlselas para descargarlas.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica las instrucciones para su asistente de programación con IA. Púlselas para descargarlas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control PromptLink - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2699617480 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Instructions</source><target state="translated">Instrucciones IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Instrucciones IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control PromptLink - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 3577621292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the empty template to fill in. Choose it to download it.</source><target state="translated">Especifica la plantilla vacía que hay que rellenar. Púlsela para descargarla.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la plantilla vacía que hay que rellenar. Púlsela para descargarla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control TemplateLink - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 3577621292 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Template</source><target state="translated">Plantilla</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Plantilla"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control TemplateLink - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 1641543347 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open your AI coding assistant (GitHub Copilot, Claude Code or similar) in that project and ask it to follow the instructions in waypoint-prompt.md. You can read them at the bottom of this page.</source><target state="translated">Abra su asistente de programación con IA (GitHub Copilot, Claude Code o similar) en ese proyecto y pídale que siga las instrucciones de waypoint-prompt.md. Puede leerlas al final de esta página.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abra su asistente de programación con IA (GitHub Copilot, Claude Code o similar) en ese proyecto y pídale que siga las instrucciones de waypoint-prompt.md. Puede leerlas al final de esta página."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step3 - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 1641543347 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>3. Ask Your AI Assistant</source><target state="translated">3. Pídaselo a su asistente de IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="3. Pídaselo a su asistente de IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 1003846730 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import the completed waypoint-template.json. The wizard arrives disabled, so you can review it on the Waypoint Wizards page before you enable it.</source><target state="translated">Importe el waypoint-template.json completado. El asistente llega deshabilitado, así que puede revisarlo en la página Asistentes Waypoint antes de habilitarlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importe el waypoint-template.json completado. El asistente llega deshabilitado, así que puede revisarlo en la página Asistentes Waypoint antes de habilitarlo."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step4 - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 1003846730 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>4. Import the Wizard</source><target state="translated">4. Importe el asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="4. Importe el asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control Step4 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2433433351 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the action that imports the completed template. Choose it to select the file.</source><target state="translated">Especifica la acción que importa la plantilla completada. Púlsela para seleccionar el fichero.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la acción que importa la plantilla completada. Púlsela para seleccionar el fichero."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control ImportLink - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Control 2433433351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed Template</source><target state="translated">Plantilla completada</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Plantilla completada"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Control ImportLink - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 590162730 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download waypoint-prompt.md with the instructions shown on this page.</source><target state="translated">Descarga waypoint-prompt.md con las instrucciones que se muestran en esta página.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descarga waypoint-prompt.md con las instrucciones que se muestran en esta página."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action ExportPromptAction - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 590162730 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export AI Instructions</source><target state="translated">Exportar instrucciones IA</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar instrucciones IA"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action ExportPromptAction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 1256075598 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Download waypoint-template.json, an empty wizard in JSON format for your AI coding assistant to fill in.</source><target state="translated">Descarga waypoint-template.json, un asistente vacío en formato JSON para que lo rellene su asistente de programación con IA.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Descarga waypoint-template.json, un asistente vacío en formato JSON para que lo rellene su asistente de programación con IA."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action ExportTemplateAction - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 1256075598 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Template</source><target state="translated">Exportar plantilla</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Exportar plantilla"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action ExportTemplateAction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 4142930894 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import the completed waypoint-template.json.</source><target state="translated">Importa el waypoint-template.json completado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importa el waypoint-template.json completado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action ImportRouteAction - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 4142930894 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Wizard</source><target state="translated">Importar asistente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Importar asistente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action ImportRouteAction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183288654 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Process</source><target state="translated">Inicio</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Inicio"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Route Template - Action Category_Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2675487305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Edit Text</source><target state="translated">Editar texto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Editar texto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Text Editor - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2675487305 - NamedType 4280004770" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Maximum %1 characters. Formatting is not kept: the text is saved as plain text.</source><target state="translated">Máximo %1 caracteres. El formato no se conserva: el texto se guarda como texto sin formato.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Máximo %1 caracteres. El formato no se conserva: el texto se guarda como texto sin formato.", %1 = Maximum length</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Text Editor - NamedType LengthLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 2675487305 - NamedType 3255873965" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The text has %1 characters, but it can have %2 at most.</source><target state="translated">El texto tiene %1 caracteres, pero puede tener %2 como máximo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El texto tiene %1 caracteres, pero puede tener %2 como máximo.", %1 = Current length, %2 = Maximum length</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Text Editor - NamedType TooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2675487305 - Control 2424663786 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many characters the text can have.</source><target state="translated">Especifica cuántos caracteres puede tener el texto.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántos caracteres puede tener el texto."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Text Editor - Control LengthField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2675487305 - Control 4263934329 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the text. Choose OK to keep your changes.</source><target state="translated">Especifica el texto. Pulse Aceptar para conservar los cambios.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el texto. Pulse Aceptar para conservar los cambios."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Text Editor - Control TextField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3372647708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Fields</source><target state="translated">Campos del paso</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campos del paso"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Waypoint Field List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 503353295 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fields of the Selected Step</source><target state="translated">Campos del paso seleccionado</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campos del paso seleccionado"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Waypoint Field Subpage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 760503209 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoints</source><target state="translated">Pasos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pasos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Waypoint Subpage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 760503209 - Action 183296051 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the fields that are checked and defaulted on this step.</source><target state="translated">Configure los campos que se comprueban y rellenan por defecto en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Configure los campos que se comprueban y rellenan por defecto en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Waypoint Subpage - Action Fields - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 760503209 - Action 183296051 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fields</source><target state="translated">Campos</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Campos"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Waypoint Subpage - Action Fields - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Wizard</source><target state="translated">Asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 1090566896" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All checks passed.</source><target state="translated">Todas las comprobaciones son correctas.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Todas las comprobaciones son correctas."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType AllChecksPassedTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 3452861892" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 of %2 checks pending.</source><target state="translated">%1 de %2 comprobaciones pendientes.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 de %2 comprobaciones pendientes.", %1 = Pending checks, %2 = Total checks</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType ChecksPendingLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 1961669200" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default values applied: %1.</source><target state="translated">Valores por defecto aplicados: %1.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Valores por defecto aplicados: %1.", %1 = Number of values</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType DefaultsAppliedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 148219246" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All checks passed. Your setup is complete.</source><target state="translated">Todas las comprobaciones son correctas. La configuración está completa.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Todas las comprobaciones son correctas. La configuración está completa."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType FinishAllPassedTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 588706146" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 checks are still pending. You can finish now and come back later to complete them.</source><target state="translated">%1 comprobaciones siguen pendientes. Puede finalizar ahora y volver más tarde para completarlas.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 comprobaciones siguen pendientes. Puede finalizar ahora y volver más tarde para completarlas.", %1 = Pending checks</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType FinishPendingLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 3457343716" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 checks are still pending. Do you want to finish the wizard anyway?</source><target state="translated">%1 comprobaciones siguen pendientes. ¿Desea finalizar el asistente de todos modos?</target>
+          <note from="Developer" annotates="general" priority="2">ESP="%1 comprobaciones siguen pendientes. ¿Desea finalizar el asistente de todos modos?", %1 = Pending checks</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType FinishWithPendingQst</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 4105545719" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No default values were applied. Fields that already have a value are not changed.</source><target state="translated">No se ha aplicado ningún valor por defecto. Los campos que ya tienen valor no se modifican.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No se ha aplicado ningún valor por defecto. Los campos que ya tienen valor no se modifican."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType NoDefaultsAppliedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 3318188479" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the wizard from the Waypoint Wizards page.</source><target state="translated">Abra el asistente desde la página Asistentes Waypoint.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abra el asistente desde la página Asistentes Waypoint."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType NoRouteErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 3927205056" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The wizard %1 has no steps. Add at least one step before running it.</source><target state="translated">El asistente %1 no tiene pasos. Añada al menos un paso antes de ejecutarlo.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El asistente %1 no tiene pasos. Añada al menos un paso antes de ejecutarlo.", %1 = Route code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType NoWaypointsErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 2473873469" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This wizard has %1 steps.</source><target state="translated">Este asistente tiene %1 pasos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Este asistente tiene %1 pasos.", %1 = Number of steps</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType StepCountLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - NamedType 243038527" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Step %1 of %2</source><target state="translated">Paso %1 de %2</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Paso %1 de %2", %1 = Current step, %2 = Number of steps</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - NamedType StepProgressLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 197703991 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source><target state="translated">Especifica el banner del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control MediaResourcesDone - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 3565160585 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Finish to mark this wizard as completed.</source><target state="translated">Pulse Finalizar para marcar este asistente como completado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Finalizar para marcar este asistente como completado."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control ThatsIt - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 3565160585 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>That's it!</source><target state="translated">¡Eso es todo!</target>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Eso es todo!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control ThatsIt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 1357897375 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether all checks of the wizard are met.</source><target state="translated">Especifica si se cumplen todas las comprobaciones del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica si se cumplen todas las comprobaciones del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control FinishSummaryField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 2390380970 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the wizard banner.</source><target state="translated">Especifica el banner del asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el banner del asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control MediaResourcesStandard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 460631906 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checks</source><target state="translated">Comprobaciones</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobaciones"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control WaypointChecks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 399893520 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many checks of this step are still pending.</source><target state="translated">Especifica cuántas comprobaciones de este paso siguen pendientes.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántas comprobaciones de este paso siguen pendientes."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepSummaryField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 2986168802 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the title of the step.</source><target state="translated">Especifica el título del paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el título del paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepCaptionField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 3842851581 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies what to do on this step.</source><target state="translated">Especifica qué hacer en este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica qué hacer en este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepInstructionsField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 370163335 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the current step.</source><target state="translated">Especifica el paso actual.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica el paso actual."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepProgressField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 73063028 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Open Page to review or change the setup. The checks are refreshed when you close it.</source><target state="translated">Pulse Abrir página para revisar o cambiar la configuración. Las comprobaciones se actualizan al cerrarla.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Abrir página para revisar o cambiar la configuración. Las comprobaciones se actualizan al cerrarla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control WaypointPage - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 73063028 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup Page</source><target state="translated">Página de configuración</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Página de configuración"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control WaypointPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 464084589 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the page that this step opens. Choose it to open the page.</source><target state="translated">Especifica la página que abre este paso. Púlsela para abrirla.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica la página que abre este paso. Púlsela para abrirla."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepPageField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 464084589 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page</source><target state="translated">Página</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Página"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepPageField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 926340698 - Property 1968111052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Choose Next to start. On each step you can open the setup page, apply default values and see which fields still need your attention.</source><target state="translated">Pulse Siguiente para empezar. En cada paso puede abrir la página de configuración, aplicar valores por defecto y ver qué campos necesitan todavía su atención.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Pulse Siguiente para empezar. En cada paso puede abrir la página de configuración, aplicar valores por defecto y ver qué campos necesitan todavía su atención."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control LetsGo - Property InstructionalText</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 926340698 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Let's go!</source><target state="translated">¡Vamos!</target>
+          <note from="Developer" annotates="general" priority="2">ESP="¡Vamos!"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control LetsGo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 1223297381 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many steps the wizard has.</source><target state="translated">Especifica cuántos pasos tiene el asistente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Especifica cuántos pasos tiene el asistente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control StepCountField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Control 2080860199 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Welcome</source><target state="translated">Bienvenido</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Bienvenido"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Control WelcomeHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 284124886 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fill the blank fields of this step with their default values. Fields that already have a value are not changed.</source><target state="translated">Rellena los campos vacíos de este paso con sus valores por defecto. Los campos que ya tienen valor no se modifican.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Rellena los campos vacíos de este paso con sus valores por defecto. Los campos que ya tienen valor no se modifican."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionApplyDefaults - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 284124886 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Defaults</source><target state="translated">Aplicar valores por defecto</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Aplicar valores por defecto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionApplyDefaults - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 2438272767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the previous step.</source><target state="translated">Va al paso anterior.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso anterior."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionBack - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 2438272767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Back</source><target state="translated">Atrás</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Atrás"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionBack - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 3259912055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mark the wizard as completed and close it.</source><target state="translated">Marca el asistente como completado y lo cierra.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Marca el asistente como completado y lo cierra."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionFinish - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 3259912055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finish</source><target state="translated">Finalizar</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Finalizar"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionFinish - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 914282563 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Go to the next step.</source><target state="translated">Va al paso siguiente.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Va al paso siguiente."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionNext - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 914282563 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Next</source><target state="translated">Siguiente</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Siguiente"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionNext - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 1114261163 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the setup page of this step.</source><target state="translated">Abre la página de configuración de este paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la página de configuración de este paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionOpenPage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3754781972 - Action 1114261163 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Page</source><target state="translated">Abrir página</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abrir página"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WPT Wizard Runner - Action ActionOpenPage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 3417131596 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Open the Waypoint wizards: guided, step-by-step setup of any extension.</source><target state="translated">Abre los asistentes Waypoint: configuración guiada paso a paso de cualquier extensión.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre los asistentes Waypoint: configuración guiada paso a paso de cualquier extensión."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTWaypointWizards - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 3417131596 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Waypoint</source><target state="translated">Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTWaypointWizards - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 3808770916 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Guide users through the setup pages of any extension, step by step.</source><target state="translated">Guíe a los usuarios por las páginas de configuración de cualquier extensión, paso a paso.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Guíe a los usuarios por las páginas de configuración de cualquier extensión, paso a paso."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTWaypoint - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 3808770916 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Waypoint</source><target state="translated">Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTWaypoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 938152576 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Create a Waypoint wizard step by step for the extension you choose.</source><target state="translated">Cree un asistente Waypoint paso a paso para la extensión que elija.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Cree un asistente Waypoint paso a paso para la extensión que elija."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTCreateWizard - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 938152576 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Create a Waypoint Wizard</source><target state="translated">Crear un asistente Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Crear un asistente Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTCreateWizard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 3168138676 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Open the list of Waypoint wizards to run, edit or create them.</source><target state="translated">Abre la lista de asistentes Waypoint para ejecutarlos, editarlos o crearlos.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Abre la lista de asistentes Waypoint para ejecutarlos, editarlos o crearlos."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTRouteList - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4042393921 - Action 3168138676 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2458191494">
+          <source>Waypoint Wizards</source><target state="translated">Asistentes Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Asistentes Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension WPT Business Manager RC - Action WPTRouteList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1034931073 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Field Check</source><target state="translated">Comprobación de campo</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Comprobación de campo"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum WPT Field Check - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1034931073 - EnumValue 2970837825 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Equals</source><target state="translated">Igual a</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Igual a"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum WPT Field Check - EnumValue Equals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1034931073 - EnumValue 3371220206 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>None</source><target state="translated">Ninguna</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Ninguna"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum WPT Field Check - EnumValue None - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1034931073 - EnumValue 1366034129 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not Blank</source><target state="translated">No vacío</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No vacío"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum WPT Field Check - EnumValue Not Blank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1034931073 - EnumValue 4244704398 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not Equals</source><target state="translated">Distinto de</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Distinto de"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum WPT Field Check - EnumValue Not Equals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1034931073 - EnumValue 1002994007 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Exists</source><target state="translated">Existe registro</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Existe registro"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum WPT Field Check - EnumValue Record Exists - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="EnumExtension 1020776071 - EnumValue 2948042868 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 1150498218">
+          <source>Waypoint</source><target state="translated">Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension WPT Assisted Setup Group - EnumValue WPT Waypoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 2948042868 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint Administrator</source><target state="translated">Administrador de Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Administrador de Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet WPT Waypoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - NamedType 1664077289" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a field before enabling Apply Default.</source><target state="translated">Seleccione un campo antes de activar Aplicar por defecto.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Seleccione un campo antes de activar Aplicar por defecto."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - NamedType ApplyWithoutFieldErr</note>
+        </trans-unit>
+        <trans-unit id="Table 3829494110 - NamedType 4175043178" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enter a default value before enabling Apply Default.</source><target state="translated">Introduzca un valor por defecto antes de activar Aplicar por defecto.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Introduzca un valor por defecto antes de activar Aplicar por defecto."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WPT Waypoint Field - NamedType ApplyWithoutValueErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 419186963" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid JSON at %1: %2 is duplicated.</source><target state="translated">JSON no válido en %1: %2 está duplicado.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="JSON no válido en %1: %2 está duplicado.", %1 = JSON path, %2 = Duplicated value</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType DuplicateValueErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 2231357647" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The import exceeds the limit for %1 (%2).</source><target state="translated">La importación supera el límite de %1 (%2).</target>
+          <note from="Developer" annotates="general" priority="2">ESP="La importación supera el límite de %1 (%2).", %1 = Element type, %2 = Maximum</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType ImportLimitErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 1788973875" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid JSON at %1: %2</source><target state="translated">JSON no válido en %1: %2</target>
+          <note from="Developer" annotates="general" priority="2">ESP="JSON no válido en %1: %2", %1 = JSON path, %2 = Validation message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType InvalidJsonPathErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 1467141851" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid JSON at %1: %2 %3 does not exist or is not supported.</source><target state="translated">JSON no válido en %1: %2 %3 no existe o no se admite.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="JSON no válido en %1: %2 %3 no existe o no se admite.", %1 = JSON path, %2 = Object type, %3 = Object ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType InvalidObjectErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 189301905" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The schema version %1 is not supported. This version of Waypoint supports schema version %2.</source><target state="translated">No se admite la versión de esquema %1. Esta versión de Waypoint admite la versión de esquema %2.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No se admite la versión de esquema %1. Esta versión de Waypoint admite la versión de esquema %2.", %1 = Received version, %2 = Supported version</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType InvalidSchemaVersionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3508800987" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid JSON at waypoints[%1].recordView: the view is not valid for table %2 (%3).</source><target state="translated">JSON no válido en waypoints[%1].recordView: la vista no es válida para la tabla %2 (%3).</target>
+          <note from="Developer" annotates="general" priority="2">ESP="JSON no válido en waypoints[%1].recordView: la vista no es válida para la tabla %2 (%3).", %1 = Waypoint index, %2 = Table ID, %3 = Table error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType InvalidViewErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 1173564909" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value exceeds %1 characters.</source><target state="translated">El valor supera los %1 caracteres.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El valor supera los %1 caracteres.", %1 = Maximum length</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType TextTooLongTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1355953603 - NamedType 3947368778" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default values are not supported for field type %1.</source><target state="translated">No se admiten valores por defecto para el tipo de campo %1.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="No se admiten valores por defecto para el tipo de campo %1.", %1 = Field type</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Route Exchange - NamedType UnsupportedDefaultTypeTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2211449188 - NamedType 2640837231" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The field %1 configured for step %2 does not exist in table %3.</source><target state="translated">El campo %1 configurado para el paso %2 no existe en la tabla %3.</target>
+          <note from="Developer" annotates="general" priority="2">ESP="El campo %1 configurado para el paso %2 no existe en la tabla %3.", %1 = Field number, %2 = Step caption, %3 = Table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit WPT Waypoint Mgt. - NamedType InvalidDefaultFieldErr</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 324807123 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Waypoint User</source><target state="translated">Usuario de Waypoint</target>
+          <note from="Developer" annotates="general" priority="2">ESP="Usuario de Waypoint"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet WPT Waypoint User - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

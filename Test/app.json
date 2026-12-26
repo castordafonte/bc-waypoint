@@ -1,0 +1,45 @@
+{
+  "id": "f1d2bdf1-7d95-4c1b-a2c1-8a8eecae431f",
+  "name": "Waypoint - Tests",
+  "publisher": "Castor Dafonte",
+  "version": "28.0.0.0",
+  "brief": "Automated tests for Waypoint.",
+  "description": "Tests for secure wizard import and default application behavior.",
+  "privacyStatement": "https://github.com/castordafonte/bc-waypoint",
+  "EULA": "https://github.com/castordafonte/bc-waypoint/blob/main/LICENSE",
+  "help": "https://github.com/castordafonte/bc-waypoint",
+  "url": "https://github.com/castordafonte/bc-waypoint",
+  "dependencies": [
+    {
+      "id": "96be639b-79ef-407a-b757-195af4a1ba62",
+      "name": "Waypoint – Configurable Wizard for BC",
+      "publisher": "Castor Dafonte",
+      "version": "28.0.0.21"
+    },
+    {
+      "id": "dd0be2ea-f733-4d65-bb34-a28f4624fb14",
+      "name": "Library Assert",
+      "publisher": "Microsoft",
+      "version": "28.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "28.0.0.0",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 89000,
+      "to": 89049
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ]
+}

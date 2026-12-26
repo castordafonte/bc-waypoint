@@ -1,0 +1,22 @@
+{
+    "folders": [
+        {
+            "path": ".AL-Go"
+        },
+        {
+            "path": "Source"
+        },
+        {
+            "path": "Test"
+        }
+    ],
+    "settings": {
+        "al.enableCodeAnalysis": true,
+        "al.codeAnalyzers": [
+            "${CodeCop}",
+            "${UICop}",
+            "${PerTenantExtensionCop}"
+        ],
+        "al.ruleSetPath": "Source/.codeAnalysis/al.ruleset.json"
+    }
+}

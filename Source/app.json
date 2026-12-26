@@ -1,0 +1,34 @@
+{
+  "id": "96be639b-79ef-407a-b757-195af4a1ba62",
+  "name": "Waypoint – Configurable Wizard for BC",
+  "publisher": "Castor Dafonte",
+  "version": "28.0.0.21",
+  "brief": "Configurable Assisted Setup wizards for Business Central, no code required.",
+  "description": "Waypoint lets you build Assisted Setup wizards from data: define a wizard, add steps that open any page, check setup fields, show a help text next to each one and apply default values. A wizard of wizards for Business Central.",
+  "privacyStatement": "https://github.com/castordafonte/bc-waypoint",
+  "EULA": "https://github.com/castordafonte/bc-waypoint/blob/main/LICENSE",
+  "help": "https://github.com/castordafonte/bc-waypoint",
+  "url": "https://github.com/castordafonte/bc-waypoint",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "28.0.0.0",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 88000,
+      "to": 88099
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ],
+  "contextSensitiveHelpUrl": "https://github.com/castordafonte/bc-waypoint"
+}
