@@ -1,51 +1,75 @@
-# Waypoint: manual de uso
+# Waypoint: user manual
 
-Waypoint crea asistentes de configuración (Assisted Setup) a partir de datos, sin código. Las capturas son de Business Central 29 con la empresa de demostración CRONUS.
+Waypoint builds Business Central setup wizards from data, with no code. Its main feature is **AI import**: your AI coding assistant reads the source code of an extension, writes the wizard, and you import it into Business Central.
 
-## 1. Lista de asistentes
-Busca **Asistentes Waypoint**. Verás cada asistente, sus pasos y quién lo completó.
+The example is **Equipment Rental Sample**, a small extension for a construction equipment rental company: rental setup, equipment categories, equipment and rental contracts.
 
-![Lista de asistentes](img/lista.jpg)
+## 1. Generate a wizard with AI
 
-## 2. Crear un asistente
-En la lista, **Inicio > Nuevo asistente paso a paso**.
+Search for **Generate a Wizard with AI**, read the conditions and accept them. Nothing is sent to any AI service from Business Central.
 
-![Bienvenida del creador](img/nuevo.jpg)
+![Choose the installed extension](img/ai.jpg)
 
-Indica código, descripción y el texto que verá el usuario.
+Choose the extension you want to configure.
 
-![Describir el asistente](img/describir.jpg)
+![Extension lookup](img/ai-lookup.jpg)
 
-Añade una línea por paso: página que se abre (`Id. página`) y tabla que se comprueba (`Id. tabla`).
+Download the two files with **Export Template** (`waypoint-template.json`) and **Export AI Instructions** (`waypoint-prompt.md`). Save both in the root folder of the AL project of the extension.
 
-![Pasos](img/pasos.jpg)
+Open your AI coding assistant in that project and ask:
 
-Debajo, define los campos del paso. El selector muestra número, nombre y título.
+> Follow the instructions in waypoint-prompt.md
 
-![Selector de campos](img/campos.jpg)
+It reads the tables and pages of the extension and fills in the template with the steps, the fields to check, the help texts and the default values.
 
-Para cada campo puedes elegir la comprobación, un texto de ayuda y un valor por defecto.
+## 2. Import the wizard
 
-![Campo con comprobación y ayuda](img/campo.jpg)
+Choose **Import Wizard** and select the completed `waypoint-template.json`.
 
-Pulsa **Finalizar** para guardar.
+![Import dialog](img/import.jpg)
 
-![Guardar](img/guardar.jpg)
+![Wizard imported](img/imported.jpg)
 
-## 3. Ejecutar un asistente
-Selecciona el asistente y pulsa **Iniciar asistente**.
+The wizard arrives disabled. Review it and enable it. For the sample, the assistant wrote three steps: number series, rental setup and equipment categories.
 
-![Bienvenida](img/bienvenida.jpg)
+![Imported wizard](img/review.jpg)
 
-Cada paso muestra el estado de las comprobaciones. **Abrir página** abre la configuración y **Aplicar valores por defecto** rellena solo los campos vacíos.
+## 3. Run the wizard
 
-![Paso con comprobaciones](img/paso.jpg)
+Choose **Start Wizard**.
 
-![Página de configuración](img/pagina.jpg)
+![Welcome](img/welcome.jpg)
 
-Al final, **Finalizar** marca el asistente como completado.
+Each step shows which fields still need attention, with the help text written for them.
 
-![Fin](img/fin.jpg)
+![Pending checks](img/setup-pending.jpg)
 
-## 4. Mover asistentes entre entornos
-En **IA y ficheros** tienes **Exportar** e **Importar** (JSON) y **Generar con IA**.
+**Open Page** opens the setup page without leaving the wizard. The checks refresh when you close it.
+
+![Setup page](img/setup-page.jpg)
+
+**Apply Defaults** fills only the blank fields.
+
+![All checks passed](img/setup-ok.jpg)
+
+The last page confirms that everything is in place. **Finish** marks the wizard as completed.
+
+![Finished](img/done.jpg)
+
+## 4. Adjust a wizard by hand
+
+**Edit Step by Step** lets you change anything the assistant wrote, or build a wizard from scratch.
+
+![Describe the wizard](img/edit-describe.jpg)
+
+One line per step: the page to open and the table to check.
+
+![Steps](img/edit-steps.jpg)
+
+For each field: the check, the help text and the default value.
+
+![Fields](img/edit-fields.jpg)
+
+## 5. Move wizards between environments
+
+**AI and Files** has **Export** and **Import** (JSON).

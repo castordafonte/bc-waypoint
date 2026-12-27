@@ -2,7 +2,9 @@
 
 Waypoint is an open-source application for Business Central that lets you build **Assisted Setup wizards from data, without writing code**. Define a wizard, add steps that open any existing page, tell Waypoint which setup fields to check, the help text to show next to each one and which default values to apply. Waypoint is completely free and open-source, distributed under the MIT license. Anyone can contribute or share ideas for its development on GitHub.
 
-**[Manual de uso](docs/manual.md)**
+> **AI import is the core of Waypoint.** Export a template and the instructions, let your AI coding assistant write a whole setup wizard for your extension from your source code, and import the result back into Business Central.
+
+**[User manual](docs/manual.md)**
 
 ---
 
