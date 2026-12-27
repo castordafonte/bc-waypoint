@@ -1,4 +1,4 @@
-# Waypoint: user manual
+# Waypoint – Configurable Wizard for BC: user manual
 
 Waypoint builds Business Central setup wizards from data, with no code. Its main feature is **AI import**: your AI coding assistant reads the source code of an extension, writes the wizard, and you import it into Business Central.
 
