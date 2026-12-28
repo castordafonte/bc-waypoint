@@ -4,7 +4,7 @@ Waypoint is an open-source application for Business Central that lets you build 
 
 > **AI import is the core of Waypoint.** Export a template and the instructions, let your AI coding assistant write a whole setup wizard for your extension from your source code, and import the result back into Business Central.
 
-**[User manual](docs/manual.md)**
+**[Website and download](https://castordafonte.github.io/en/waypoint.html)** · **[User manual](docs/manual.md)**
 
 ---
 
